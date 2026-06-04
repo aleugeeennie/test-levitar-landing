@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es" data-view="landing">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Levitat en Playa del Carmen. Departamentos premium de inversión vacacional desde $2.9M MXN, a 3 calles de la 5ta Avenida." />
+  <title>Levitat — Invierte en Playa del Carmen</title>
+  <link rel="icon" href="assets/logo-color.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="levitat.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+  <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <nav class="site-nav" id="siteNav" aria-label="Navegación principal">
+    <a class="brand" href="#top" aria-label="Levitat">
+      <img src="assets/logo-gris.svg" alt="Levitat" />
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#proyecto">Proyecto</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <button class="nav-cta magnetic js-open-form" type="button">Agendar llamada</button>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+    <a href="#proyecto">Proyecto</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#faq">FAQ</a>
+    <button class="button button--aqua js-open-form" type="button">Agendar llamada</button>
+  </div>
+
+  <main id="landingView">
+    <!-- HERO: scroll-navigable journey (Bentley-style) -->
+    <section class="hero-journey" id="top" data-scenes="4">
+      <div class="hj-stage">
+        <div class="hj-scenes" aria-hidden="true">
+          <div class="hj-scene" data-pos="50% 60%" style="background-image:url('assets/levitat-exterior.jpg')"></div>
+          <div class="hj-scene" data-pos="50% 50%" style="background-image:url('assets/levitat-lobby.jpg')"></div>
+          <div class="hj-scene" data-pos="50% 55%" style="background-image:url('assets/levitat-living.jpg')"></div>
+          <div class="hj-scene" data-pos="50% 55%" style="background-image:url('assets/levitat-dining.jpg')"></div>
+        </div>
+        <div class="hj-scrim" aria-hidden="true"></div>
+        <div class="hj-line" aria-hidden="true"></div>
+
+        <div class="container hj-content">
+          <div class="hj-captions">
+            <article class="hj-cap" data-i="0">
+              <p class="hero-eyebrow">El proyecto · Playa del Carmen</p>
+              <h1>Eleva tu inversión<br>en la Riviera Maya.</h1>
+              <p class="hj-sub">Departamentos premium desde <strong>$2.9M MXN</strong>, a 3 calles de la 5ta Avenida.</p>
+            </article>
+            <article class="hj-cap" data-i="1">
+              <p class="hero-eyebrow">La visión</p>
+              <h1>Pensamos como<br>inversionistas.</h1>
+              <p class="hj-sub">Atención directa con el desarrollador y un modelo diseñado para rentar.</p>
+            </article>
+            <article class="hj-cap" data-i="2">
+              <p class="hero-eyebrow">Los espacios</p>
+              <h1>Listos para<br>generar ingresos.</h1>
+              <p class="hj-sub">Interiores entregados llave en mano, optimizados para renta vacacional tipo Airbnb.</p>
+            </article>
+            <article class="hj-cap" data-i="3">
+              <p class="hero-eyebrow">Ubicación</p>
+              <h1>A 3 calles<br>de la 5ta.</h1>
+              <p class="hj-sub">En Zazil-Ha / Coco Beach, caminable a restaurantes, servicios y playa.</p>
+            </article>
+          </div>
+
+          <nav class="hj-nav" aria-label="Recorrido del proyecto">
+            <button type="button" data-go="0"><span>01</span> El proyecto</button>
+            <button type="button" data-go="1"><span>02</span> La visión</button>
+            <button type="button" data-go="2"><span>03</span> Los espacios</button>
+            <button type="button" data-go="3"><span>04</span> Ubicación</button>
+          </nav>
+        </div>
+
+        <div class="container hj-foot">
+          <button class="button button--aqua magnetic js-open-form" type="button">Agenda una llamada</button>
+          <div class="hj-progress" aria-hidden="true"><i></i></div>
+          <a class="scroll-hint" href="#proyecto">Desliza para recorrer</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="proof-band reveal" aria-label="Respaldo de mercado">
+      <div class="container">
+        <p class="proof-headline">Una oportunidad inmobiliaria respaldada por <em>demanda turística real.</em></p>
+        <p class="proof-sub">Zona céntrica de Playa del Carmen con alta demanda turística y enfoque en renta vacacional tipo Airbnb.</p>
+      </div>
+    </section>
+
+<!-- VIDEO: Recorrido Completo -->
+<section class="section-pad video-section" aria-label="Recorrido en video">
+  <div class="container">
+    <div class="section-head centered">
+      <iframe 
+        src="https://www.youtube.com/embed/bWnmrwMKjnU?controls=0&modestbranding=1&rel=0&playsinline=1"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        style="width: min(100%, 760px); aspect-ratio: 16 / 9; height: auto; display: block; margin: 0 auto; border: 0;"
+      ></iframe>
+    </div>
+  </div>
+</section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Diferenciadores">
+      <div class="marquee-track">
+        <span>Playa del Carmen</span><i></i><span>5ta Avenida</span><i></i><span>Zazil-Ha</span><i></i><span>Coco Beach</span><i></i><span>Renta vacacional</span><i></i><span>Administración opcional</span><i></i><span>Riviera Maya</span><i></i><span>Roof con alberca</span><i></i>
+        <span>Playa del Carmen</span><i></i><span>5ta Avenida</span><i></i><span>Zazil-Ha</span><i></i><span>Coco Beach</span><i></i><span>Renta vacacional</span><i></i><span>Administración opcional</span><i></i><span>Riviera Maya</span><i></i><span>Roof con alberca</span><i></i>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section section-pad" id="proyecto">
+      <canvas class="particle-canvas soft" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="section-head split-row">
+          <div>
+            <p class="eyebrow"><i class="sec-num">01</i> Levitat</p>
+            <h2 class="split-title">
+              <span class="line-wrap"><span class="line">Una propiedad en Playa</span></span>
+              <span class="line-wrap"><span class="line">pensada para fluir.</span></span>
+            </h2>
+          </div>
+          <p class="section-copy fade-up">Compra para usarla cuando vengas, rentarla por estancias cortas cuando no estés y operar con administración opcional si vives fuera de México.</p>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card fade-up"><span class="counter" data-count="30" data-suffix="+">0</span><small>unidades vendidas</small></article>
+          <article class="stat-card fade-up delay-1"><span>Desde</span><strong>$2.9M</strong><small>MXN sujeto a disponibilidad</small></article>
+          <article class="stat-card fade-up delay-2"><span class="counter" data-count="3">0</span><small>calles de la 5ta Avenida</small></article>
+          <article class="stat-card fade-up delay-3"><span class="counter" data-count="2">0</span><small>modelos: estudio y 1 recámara</small></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE PROP / DIFFERENTIATION -->
+    <section class="section-pad valueprop-section dark-section">
+      <canvas class="particle-canvas soft" data-particles="soft" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="valueprop-head">
+          <p class="eyebrow"><i class="sec-num">02</i> Por qué Levitat</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">La mayoría vende</span></span>
+            <span class="line-wrap"><span class="line">departamentos.</span></span>
+            <span class="line-wrap"><span class="line">Nosotros pensamos</span></span>
+            <span class="line-wrap"><span class="line">como inversionistas.</span></span>
+          </h2>
+          <p class="valueprop-lead fade-up delay-1">Levitat fue creado para personas que buscan más que una propiedad bonita: buscan flujo potencial, plusvalía y una operación sencilla incluso viviendo fuera de México.</p>
+        </div>
+        <div class="valueprop-grid">
+          <article class="vp-card reveal">
+            <span class="vp-index">01</span>
+            <h3>Ideal para inversionistas internacionales</h3>
+            <p>Perfecto para compradores que desean una propiedad vacacional rentable en México sin complicaciones operativas.</p>
+          </article>
+          <article class="vp-card reveal delay-1">
+            <span class="vp-index">02</span>
+            <h3>Atención directa del desarrollador</h3>
+            <p>Hablas directamente con el equipo comercial y desarrollador, sin intermediarios ni procesos impersonales.</p>
+          </article>
+          <article class="vp-card reveal delay-2">
+            <span class="vp-index">03</span>
+            <h3>Modelo orientado a renta vacacional</h3>
+            <p>Desde la ubicación hasta las amenidades, todo está pensado para aumentar el atractivo y la demanda dentro del mercado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section-pad features-section">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow"><i class="sec-num">03</i> Invierte con confianza</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Todo para invertir</span></span>
+            <span class="line-wrap"><span class="line">sin fricción.</span></span>
+          </h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-media"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/PORTADA-1-REC-CERRADA-600x395.jpg" alt="Interior diseñado para renta vacacional" /></div>
+            <h3>Diseñado para Airbnb desde la arquitectura</h3>
+            <p>Layouts optimizados para estadías vacacionales con amenidades que aumentan la ocupación y el atractivo para huéspedes internacionales.</p>
+          </article>
+          <article class="feature-card reveal delay-1">
+            <div class="feature-media"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2021/05/13.-PHOTO-2024-05-22-13-44-02-600x395.jpg" alt="Departamento amueblado llave en mano" /></div>
+            <h3>Administración para inversionistas foráneos</h3>
+            <p>Ideal para personas que viven en otros países o ciudades y buscan ingresos sin tener que operar la propiedad personalmente.</p>
+          </article>
+          <article class="feature-card reveal delay-2">
+            <div class="feature-media"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/11/UBICACION.jpg" alt="Ubicación estratégica en Playa del Carmen" /></div>
+            <h3>Ubicación estratégica en Playa del Carmen</h3>
+            <p>Cerca de la playa, zonas turísticas, restaurantes y puntos de alto flujo que impulsan demanda constante durante todo el año.</p>
+          </article>
+        </div>
+        <div class="centered features-cta">
+          <button class="button button--aqua magnetic js-open-form" type="button">Solicita una asesoría personalizada</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS / PRICING -->
+    <section class="section-pad models-section" id="modelos">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow"><i class="sec-num">04</i> Opciones de inversión</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Elige tu entrada</span></span>
+            <span class="line-wrap"><span class="line">a Playa del Carmen.</span></span>
+          </h2>
+        </div>
+
+        <div class="model-carousel" id="modelCarousel">
+          <div class="mc-tabs">
+            <button class="mc-tab is-active" type="button" data-model="estudio">Estudio Premium · $2.9M</button>
+            <button class="mc-tab" type="button" data-model="rec1">1 Recámara · $3.5M</button>
+          </div>
+
+          <div class="mc-body">
+            <div class="mc-stage">
+              <div class="mc-track is-active" data-model="estudio">
+                <figure class="mc-slide"><img src="assets/levitat-living.jpg" alt="Sala comedor del estudio Levitat" /><figcaption>Sala · comedor</figcaption></figure>
+                <figure class="mc-slide"><img src="assets/levitat-dining.jpg" alt="Cocina integrada del estudio Levitat" /><figcaption>Cocina integrada</figcaption></figure>
+                <figure class="mc-slide"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2021/05/13.-PHOTO-2024-05-22-13-44-02-600x395.jpg" alt="Interior del estudio Levitat" /><figcaption>Vista interior</figcaption></figure>
+                <figure class="mc-slide"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/11/UBICACION.jpg" alt="Roof y alberca Levitat" /><figcaption>Roof &amp; alberca</figcaption></figure>
+              </div>
+              <div class="mc-track" data-model="rec1" hidden>
+                <figure class="mc-slide"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/PORTADA-1-REC-CERRADA-600x395.jpg" alt="Sala de la unidad de 1 recámara Levitat" /><figcaption>Sala principal</figcaption></figure>
+                <figure class="mc-slide"><img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-22-at-13.43.01-scaled-e1716674764935-600x395.jpeg" alt="Recámara de la unidad de 1 recámara Levitat" /><figcaption>Recámara</figcaption></figure>
+                <figure class="mc-slide"><img src="assets/levitat-lobby.jpg" alt="Lobby de Levitat" /><figcaption>Lobby Levitat</figcaption></figure>
+                <figure class="mc-slide"><img src="assets/levitat-exterior.jpg" alt="Fachada de Levitat" /><figcaption>Fachada</figcaption></figure>
+              </div>
+              <button class="mc-arrow mc-prev" type="button" aria-label="Anterior">‹</button>
+              <button class="mc-arrow mc-next" type="button" aria-label="Siguiente">›</button>
+              <div class="mc-counter"><span class="mc-cur">1</span> / <span class="mc-total">4</span></div>
+            </div>
+
+            <aside class="mc-info">
+              <div class="mc-panel" data-model="estudio">
+                <span class="badge">Ideal inversión</span>
+                <h3>Estudios Premium</h3>
+                <strong class="mc-price">Desde $2.9M MXN</strong>
+                <p>Compacto, funcional y pensado para renta vacacional tipo Airbnb o uso flexible.</p>
+                <ul>
+                  <li>45 m² aprox.</li>
+                  <li>Cocina equipada</li>
+                  <li>Terraza</li>
+                  <li>Roof + alberca</li>
+                  <li>Administración opcional</li>
+                  <li>Entrega inmediata</li>
+                </ul>
+                <button class="button button--aqua js-open-form" type="button">Ver disponibilidad</button>
+              </div>
+              <div class="mc-panel" data-model="rec1" hidden>
+                <span class="badge">Uso + renta</span>
+                <h3>1 Recámara</h3>
+                <strong class="mc-price">Desde $3.5M MXN</strong>
+                <p>Más espacio y mayor potencial de ocupación, con acabados premium.</p>
+                <ul>
+                  <li>52 m² aprox.</li>
+                  <li>Recámara + baño</li>
+                  <li>Sala / comedor</li>
+                  <li>Terraza</li>
+                  <li>Amenidades completas</li>
+                  <li>Amueblado llave en mano</li>
+                </ul>
+                <button class="button button--aqua js-open-form" type="button">Ver disponibilidad</button>
+              </div>
+            </aside>
+          </div>
+
+          <div class="mc-dots" aria-hidden="true"></div>
+        </div>
+<!--         <p class="disclaimer">Galería ilustrativa — puedes sustituir estas vistas por las carpetas LEVITAT HUNAH (Estudio / 1 Rec / Áreas comunes) e IXBALA. Disponibilidad y precios sujetos a cambio sin previo aviso.</p>
+ -->
+<!-- VIDEOS -->
+<section class="section-pad video-section" style="width: 100%;">
+  <div class="container" style="max-width: 1180px; width: 100%; margin: 0 auto;">
+    
+    <div 
+      style="
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+      "
+    >
+
+      <iframe 
+        src="https://www.youtube.com/embed/KJQE1a4YQqo?controls=0&modestbranding=1&rel=0&playsinline=1"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        style="
+          width: calc(50% - 12px);
+          aspect-ratio: 16 / 9;
+          height: auto;
+          display: block;
+          border: 0;
+        "
+      ></iframe>
+
+      <iframe 
+        src="https://www.youtube.com/embed/CxzN9w_J6OY?controls=0&modestbranding=1&rel=0&playsinline=1"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        style="
+          width: calc(50% - 12px);
+          aspect-ratio: 16 / 9;
+          height: auto;
+          display: block;
+          border: 0;
+        "
+      ></iframe>
+
+    </div>
+  </div>
+</section>
+    </section>
+
+    <!-- PHOTO STRIP -->
+    <section class="photo-strip" aria-label="Galería visual Levitat">
+      <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/LEVITAT-2-6NIV-VISTA-22-1024x576.jpeg" alt="Fachada Levitat" />
+      <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2021/05/13.-PHOTO-2024-05-22-13-44-02-600x395.jpg" alt="Interior de estudio" />
+      <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/PORTADA-1-REC-CERRADA-600x395.jpg" alt="Interior de una recámara" />
+      <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-22-at-13.43.01-scaled-e1716674764935-600x395.jpeg" alt="Recámara" />
+      <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/11/UBICACION.jpg" alt="Vista aérea de ubicación" />
+    </section>
+
+    <!-- USE CASES -->
+    <section class="section-pad usecases-section">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow"><i class="sec-num">05</i> Para distintos objetivos</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Crece tu patrimonio</span></span>
+            <span class="line-wrap"><span class="line">con bienes raíces.</span></span>
+          </h2>
+        </div>
+        <div class="usecase-grid">
+          <article class="usecase reveal"><span class="uc-num">01</span><h3>Inversión patrimonial</h3><p>Diversifica tu capital con un activo tangible en una de las zonas con mayor crecimiento turístico de México.</p></article>
+          <article class="usecase reveal delay-1"><span class="uc-num">02</span><h3>Ingresos vacacionales</h3><p>Obtén ingresos potenciales por plataformas como Airbnb sin tener que vivir en Playa del Carmen.</p></article>
+          <article class="usecase reveal delay-2"><span class="uc-num">03</span><h3>Segunda propiedad</h3><p>Aprovecha precios de preventa y el crecimiento de Riviera Maya para incrementar el valor en el tiempo.</p></article>
+          <article class="usecase reveal delay-3"><span class="uc-num">04</span><h3>Vives fuera</h3><p>Administración opcional para operar tu unidad a distancia, sin complicaciones.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="section-pad location-section" id="ubicacion">
+      <div class="container location-grid">
+        <div class="location-copy">
+          <p class="eyebrow"><i class="sec-num">06</i> Ubicación caminable</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">A 3 calles de la 5ta.</span></span>
+            <span class="line-wrap"><span class="line">Cerca de lo que renta.</span></span>
+          </h2>
+          <p class="fade-up delay-1">Levitat está en Zazil-Ha / Coco Beach: una zona residencial, turística y sofisticada de Playa del Carmen, conectada con restaurantes, playa, servicios y vida urbana. Una ciudad donde tienes todo caminando, sin necesidad de coche.</p>
+          <div class="chips fade-up delay-2">
+            <span>Restaurantes</span><span>Supermercados</span><span>Accesos a playa</span><span>Farmacias</span><span>5ta Avenida</span><span>Coco Beach</span>
+          </div>
+        </div>
+        <div class="map-card reveal">
+          <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/11/UBICACION.jpg" alt="Vista aérea de Levitat cerca del mar" />
+          <div class="map-pin pin-1 levitate">Levitat</div>
+          <div class="map-pin pin-2 levitate delay-float">5ta Av.</div>
+          <div class="map-pin pin-3 levitate delay-float-2">Playa</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section-pad process-section" id="proceso">
+      <div class="container">
+        <div class="process-head">
+          <p class="eyebrow"><i class="sec-num">07</i> Compra con claridad</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Explora. Conecta.</span></span>
+            <span class="line-wrap"><span class="line">Decide con calma.</span></span>
+          </h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card reveal"><span>01</span><h3>Genera interés</h3><p>Te compartimos unidades, precios y etapa actual según tu perfil de inversión.</p></article>
+          <article class="process-card reveal delay-1"><span>02</span><h3>Resuelve tus dudas</h3><p>Por WhatsApp, llamada o videollamada con el equipo comercial.</p></article>
+          <article class="process-card reveal delay-2"><span>03</span><h3>Revisa tu escenario</h3><p>Propuesta de compra personalizada: crédito, Infonavit o recursos propios.</p></article>
+          <article class="process-card reveal delay-3"><span>04</span><h3>Avanza sin presión</h3><p>Visita, carta oferta, apartado, contrato, entrega y escritura.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL VISUAL CTA -->
+    <section class="visual-break visual-break--video" data-video="Levitat Largo color">
+      <!-- INCRUSTA AQUÍ tu video "Levitat Largo color" (reemplaza la imagen de fondo por tu <video>) -->
+      <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/11/UBICACION.jpg" alt="Vista de Playa del Carmen desde Levitat" />
+      <span class="vb-videotag" aria-hidden="true"><span class="vs-play"></span> Video: Levitat Largo color</span>
+      <div class="visual-break-content">
+        <p class="eyebrow">Playa se vive caminando</p>
+        <h2>Invierte donde otros vienen a descansar.</h2>
+        <button class="button button--aqua magnetic js-open-form" type="button">Agendar llamada</button>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section-pad testimonials-section">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow"><i class="sec-num">08</i> Experiencia Levitat</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Lo que valoran</span></span>
+            <span class="line-wrap"><span class="line">quienes ya invirtieron.</span></span>
+          </h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal"><div class="t-head"><img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=160&h=160&fit=crop&crop=faces&q=80" alt="David López" /><div><strong>David López</strong><small>Inversionista · CDMX</small></div></div><p>“Buscaba una propiedad en la Riviera Maya que pudiera usar algunas semanas al año y rentar el resto del tiempo. Levitat me dio claridad y confianza en todo el proceso.”</p></article>
+          <article class="testimonial-card reveal delay-1"><div class="t-head"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=160&h=160&fit=crop&crop=faces&q=80" alt="Mariana González" /><div><strong>Mariana González</strong><small>Inversionista · Monterrey</small></div></div><p>“Lo que más me convenció fue que entendían perfectamente el modelo de renta y cómo operarlo para quienes vivimos en otra ciudad.”</p></article>
+          <article class="testimonial-card reveal delay-2"><div class="t-head"><img src="https://images.unsplash.com/photo-1545167622-3a6ac756afa4?w=160&h=160&fit=crop&crop=faces&q=80" alt="Carlos Herrera" /><div><strong>Carlos Herrera</strong><small>Inversionista · Guadalajara</small></div></div><p>“La ubicación a unas calles de la 5ta y el enfoque en renta vacacional fue justo lo que buscaba para diversificar mi patrimonio.”</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" aria-label="Galería">
+      <div class="gallery-grid">
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/LEVITAT-2-6NIV-VISTA-22-1024x576.jpeg" alt="Render exterior Levitat" />
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2021/05/13.-PHOTO-2024-05-22-13-44-02-600x395.jpg" alt="Interior Levitat" />
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/PORTADA-1-REC-CERRADA-600x395.jpg" alt="Cocina Levitat" />
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-22-at-13.43.01-scaled-e1716674764935-600x395.jpeg" alt="Recámara Levitat" />
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/10/brochure-768x700.jpg" alt="Brochure Levitat" />
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/11/UBICACION.jpg" alt="Ubicación Levitat" />
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-pad faq-section" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow"><i class="sec-num">09</i> Antes de invertir</p>
+          <h2 class="split-title">
+            <span class="line-wrap"><span class="line">Preguntas claras.</span></span>
+            <span class="line-wrap"><span class="line">Respuestas simples.</span></span>
+          </h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item is-open"><button class="faq-q" type="button">¿Necesito vivir en Playa del Carmen para operar la propiedad?<span></span></button><div class="faq-a"><p>No. El modelo está diseñado para inversionistas foráneos. Puedes apoyarte en el servicio de administración para operar la unidad de forma remota.</p></div></article>
+          <article class="faq-item"><button class="faq-q" type="button">¿Qué tipo de rentabilidad puede generar?<span></span></button><div class="faq-a"><p>La rentabilidad depende de ocupación, temporada y operación. Playa del Carmen mantiene una demanda turística sólida durante gran parte del año. En llamada revisamos escenarios contigo.</p></div></article>
+          <article class="faq-item"><button class="faq-q" type="button">¿Qué seguridad tengo como inversionista?<span></span></button><div class="faq-a"><p>Trabajarás directamente con el desarrollador y recibirás acompañamiento durante todo el proceso de compra, escrituración y operación.</p></div></article>
+          <article class="faq-item"><button class="faq-q" type="button">¿Qué formas de pago revisan?<span></span></button><div class="faq-a"><p>Crédito hipotecario, Infonavit o recursos propios, según tu perfil de compra.</p></div></article>
+          <article class="faq-item"><button class="faq-q" type="button">¿Dónde está ubicado exactamente?<span></span></button><div class="faq-a"><p>En la colonia Zazil-Ha / Coco Beach, a 3 calles de la 5ta Avenida, cerca de restaurantes, servicios y playa.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta section-pad dark-section">
+      <canvas class="particle-canvas" data-particles="form" aria-hidden="true"></canvas>
+      <div class="container final-card reveal">
+        <div>
+          <p class="eyebrow">Discovery de 15 min</p>
+          <h2>Agenda una llamada y conoce si este proyecto hace sentido para tu estrategia de inversión.</h2>
+          <p>Recibe disponibilidad actualizada, precios, esquema de preventa y atención personalizada directamente con el área comercial de Levitat.</p>
+        </div>
+        <button class="button button--aqua magnetic js-open-form" type="button">Quiero recibir información</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- POPUP FORM -->
+  <div class="lead-popup" id="leadPopup" role="dialog" aria-modal="true" aria-labelledby="leadTitle" aria-hidden="true">
+    <div class="popup-backdrop" data-close-popup></div>
+    <div class="popup-shell">
+      <button class="popup-close" type="button" aria-label="Cerrar formulario" data-close-popup>×</button>
+      <div class="popup-photo">
+        <img src="https://levitatcondos.com/levitat20/wp-content/uploads/2024/05/LEVITAT-2-6NIV-VISTA-22-1024x576.jpeg" alt="Levitat" />
+        <div class="popup-aside">
+          <span class="pa-brand">Levitat · Playa del Carmen</span>
+          <strong class="pa-title">Recibe disponibilidad y precios actualizados.</strong>
+          <ul class="pa-points">
+            <li>Desde $2.9M MXN</li>
+            <li>A 3 calles de la 5ta Avenida</li>
+            <li>Atención directa con el desarrollador</li>
+          </ul>
+        </div>
+      </div>
+      <form class="lead-form" id="leadForm">
+        <p class="eyebrow">Agenda / disponibilidad</p>
+        <h2 id="leadTitle">Dinos qué buscas y te mandamos opciones.</h2>
+        <p>Respuesta personalizada vía llamada o WhatsApp. Sin compromiso.</p>
+        <div class="form-grid-small">
+          <label>Nombre completo<input name="name" type="text" placeholder="Tu nombre" required></label>
+          <label>WhatsApp<input name="phone" type="tel" placeholder="+52" required></label>
+        </div>
+        <label>Correo<input name="email" type="email" placeholder="tu@email.com" required></label>
+        <div class="form-grid-small">
+          <label>¿Qué buscas?<select name="interest"><option>Inversión</option><option>Uso personal</option><option>Ambos</option></select></label>
+          <label>Rango de inversión<select name="budget"><option>$2.9M–$3.5M</option><option>$3.5M+</option><option>Aún estoy evaluando</option></select></label>
+        </div>
+        <div class="form-grid-small">
+          <label>Forma de pago<select name="payment"><option>Crédito hipotecario</option><option>Infonavit</option><option>Recursos propios</option><option>Aún no sé</option></select></label>
+          <label>Tiempo de compra<select name="timing"><option>0–3 meses</option><option>3–6 meses</option><option>6+ meses</option></select></label>
+        </div>
+        <label>Unidad de interés<select name="unit"><option>Quiero recomendación</option><option>Estudio Premium</option><option>1 Recámara</option></select></label>
+        <label class="check"><input name="consent" type="checkbox" required><span>Acepto ser contactada/o por Levitat para recibir información del proyecto.</span></label>
+        <button class="button button--dark form-submit" type="submit">Enviar solicitud</button>
+        <small>Precios y disponibilidad sujetos a cambio sin previo aviso.</small>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo-gris.svg" alt="Levitat" />
+        <p>Departamentos premium de inversión vacacional en Playa del Carmen. Diseñados para generar ingresos y plusvalía.</p>
+      </div>
+      <div>
+        <strong>Contacto</strong>
+        <a href="tel:+529981708202">+52 998 170 8202</a>
+        <a href="mailto:hola@levitatcondos.com">hola@levitatcondos.com</a>
+        <a href="https://wa.me/529981708202" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Términos y condiciones</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Levitat. Todos los derechos reservados.</span>
+      <a href="https://dinametra.com/" target="_blank" rel="noopener">Desarrollado por Dinametra</a>
+    </div>
+  </footer>
+  <script src="levitat.js"></script>
+</body>
+</html>
